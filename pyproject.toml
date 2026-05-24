@@ -1,0 +1,21 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "RAG Q&A System with Streamlit UI and FastAPI Backend"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.136.1",
+    "inngest>=0.5.18",
+    "llama-index-core>=0.14.22",
+    "llama-index-embeddings-ollama>=0.9.0",
+    "llama-index-llms-ollama>=0.10.1",
+    "llama-index-readers-file>=0.6.0",
+    "llama-index-vector-stores-qdrant>=0.4.0",
+    "python-dotenv>=1.2.2",
+    "qdrant-client>=1.18.0",
+    "streamlit>=1.57.0",
+    "uvicorn>=0.47.0",
+    "requests>=2.31.0",
+    "pydantic>=2.0.0",
+]
